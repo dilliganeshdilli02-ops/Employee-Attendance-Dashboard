@@ -1,0 +1,75 @@
+body{
+    font-family: Arial;
+    background-color: lightgray;
+    margin: 20px;
+}
+
+h1{
+    text-align: center;
+    color: blue;
+}
+
+form{
+    background-color: white;
+    padding: 15px;
+    width: 400px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+label{
+    display: block;
+    margin-top: 10px;
+}
+
+input{
+    width: 100%;
+    padding: 5px;
+}
+
+button{
+    width: 100%;
+    padding: 8px;
+    margin-top: 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+table{
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,td{
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+th{
+    background-color: blue;
+    color: white;
+}
+
+.excellent{
+    color: green;
+    font-weight: bold;
+}
+
+.good{
+    color: blue;
+    font-weight: bold;
+}
+
+.average{
+    color: orange;
+    font-weight: bold;
+}
+
+.poor{
+    color: red;
+    font-weight: bold;
+}
